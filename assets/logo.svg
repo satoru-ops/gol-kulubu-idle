@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#193a28"/><stop offset="1" stop-color="#07130f"/></linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#d5ff79"/><stop offset="1" stop-color="#9bdd36"/></linearGradient>
+    <clipPath id="ball"><circle cx="512" cy="480" r="205"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <path d="M512 105 820 220v270c0 192-125 335-308 429C329 825 204 682 204 490V220z" fill="url(#lime)"/>
+  <path d="M512 157 772 254v233c0 157-99 281-260 366-161-85-260-209-260-366V254z" fill="#102319"/>
+  <circle cx="512" cy="480" r="218" fill="#b8f34b"/><circle cx="512" cy="480" r="205" fill="#f3f6ed"/>
+  <g clip-path="url(#ball)" fill="#11231a" stroke="#11231a" stroke-width="13" stroke-linejoin="round">
+    <path d="m512 390 76 55-29 89h-94l-29-89z"/><path d="m512 390 0-112 106 39-30 128z"/>
+    <path d="m436 445-99-32 29-106 146-29v112z"/><path d="m465 534-62 97-103-76 37-142 99 32z"/>
+    <path d="m559 534 62 97 103-76-37-142-99 32z"/><path d="m588 445 30-128 146 29 29 106-99 32z"/>
+    <path d="m465 534-62 97 109 92 109-92-62-97z"/><path d="m512 614v109"/>
+  </g>
+  <path d="M310 756c52 54 120 99 202 139 82-40 150-85 202-139" fill="none" stroke="#b8f34b" stroke-width="18" stroke-linecap="round" opacity=".9"/>
+</svg>
