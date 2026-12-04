@@ -23,6 +23,6 @@ npm run android:add
 npm run android:sync
 ```
 
-Ardından Android Studio'da `android` klasörünü açıp **Build > Build APK(s)** seçin. APK Android Studio'nun `android/app/build/outputs/apk/` klasöründe oluşur.
+Ardından Android Studio'da `android` klasörünü açıp **Build > Build APK(s)** seçin. APK Android Studio'nun `android/app/build/outputs/apk/debug/app-debug.apk` klasöründe oluşur. GitHub Actions da her `main` güncellemesinde debug APK'yı derleyip GitHub Release'e ekler.
 
 Gerçek oyuncuların adları oyundaki kurgusal değerlerle kullanılır; oyun herhangi bir oyuncu lisansı veya resmi takım bağlantısı iddia etmez.
